@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+  <Properties>
+    <Property name="logPath">./logs</Property>
+    <!-- collapse internal newlines so TestNG multi-line messages print on one line -->
+    <Property name="logPattern">%d{yyyy-MM-dd HH:mm:ss} [%level] %c{1} - %replace{%msg}{[\r\n]+}{ }%n</Property>
+    <Property name="maxFileSize">10MB</Property>
+    <Property name="maxHistory">14</Property>
+  </Properties>
+
+  <Appenders>
+    <Console name="Console" target="SYSTEM_OUT">
+      <PatternLayout pattern="${logPattern}"/>
+    </Console>
+
+    <RollingFile name="RollingFile"
+                 fileName="${logPath}/automation.log"
+                 filePattern="${logPath}/automation-%d{yyyy-MM-dd}-%i.log.gz"
+                 append="true">
+      <PatternLayout pattern="${logPattern}"/>
+      <Policies>
+        <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+        <SizeBasedTriggeringPolicy size="${maxFileSize}"/>
+      </Policies>
+      <DefaultRolloverStrategy max="${maxHistory}"/>
+    </RollingFile>
+
+    <!-- async wrapper to avoid blocking test threads -->
+    <Async name="AsyncFile">
+      <AppenderRef ref="RollingFile"/>
+    </Async>
+  </Appenders>
+
+  <Loggers>
+    <!-- Make TestNG logs follow the same layout -->
+    <Logger name="org.testng" level="debug" additivity="false">
+      <AppenderRef ref="Console"/>
+      <AppenderRef ref="AsyncFile"/>
+    </Logger>
+
+    <!-- Framework/package-level logger for verbose output during development -->
+    <Logger name="testBase" level="debug" additivity="false">
+      <AppenderRef ref="Console"/>
+      <AppenderRef ref="AsyncFile"/>
+    </Logger>
+
+    <Root level="debug">
+      <AppenderRef ref="Console"/>
+      <AppenderRef ref="AsyncFile"/>
+    </Root>
+  </Loggers>
+</Configuration>

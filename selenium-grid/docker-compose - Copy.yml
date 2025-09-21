@@ -1,0 +1,99 @@
+version: '3.8'
+
+services:
+  selenium-hub:
+    image: selenium/hub:4.35.0
+    container_name: selenium-hub-yaml
+    ports:
+      - "4442:4442"
+      - "4443:4443"
+      - "4444:4444"
+    volumes:
+      - ./selenium-grid-config.yaml:/opt/selenium/config.yaml:ro
+    environment:
+      - SE_CONFIG=/opt/selenium/config.yaml
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:4444/status || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - selenium-grid
+
+  chrome-node:
+    image: selenium/node-chrome:4.35.0
+    container_name: chrome-node-yaml
+    depends_on:
+      - selenium-hub
+    shm_size: 2gb
+    environment:
+      - SE_EVENT_BUS_HOST=selenium-hub
+      - SE_EVENT_BUS_PUBLISH_PORT=4442
+      - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
+      - SE_NODE_MAX_INSTANCES=2
+      - SE_NODE_MAX_SESSIONS=2
+      # Force Xvfb screen settings (fixes mobile layout issues)
+      - SCREEN_WIDTH=1920
+      - SCREEN_HEIGHT=1080
+      - SCREEN_DEPTH=24
+      - SCREEN_DPI=96
+    volumes:
+      - ./selenium-grid-config.yaml:/opt/selenium/config.yaml:ro
+    ports:
+      - "7900:7900" # VNC
+    restart: unless-stopped
+    networks:
+      - selenium-grid
+
+  firefox-node:
+    image: selenium/node-firefox:4.35.0
+    container_name: firefox-node-yaml
+    depends_on:
+      - selenium-hub
+    shm_size: 2gb
+    environment:
+      - SE_EVENT_BUS_HOST=selenium-hub
+      - SE_EVENT_BUS_PUBLISH_PORT=4442
+      - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
+      - SE_NODE_MAX_INSTANCES=1
+      - SE_NODE_MAX_SESSIONS=1
+      - SCREEN_WIDTH=1920
+      - SCREEN_HEIGHT=1080
+      - SCREEN_DEPTH=24
+      - SCREEN_DPI=96
+    volumes:
+      - ./selenium-grid-config.yaml:/opt/selenium/config.yaml:ro
+    ports:
+      - "7901:7900"
+    restart: unless-stopped
+    networks:
+      - selenium-grid
+
+  edge-node:
+    image: selenium/node-edge:4.35.0
+    container_name: edge-node-yaml
+    depends_on:
+      - selenium-hub
+    shm_size: 2gb
+    environment:
+      - SE_EVENT_BUS_HOST=selenium-hub
+      - SE_EVENT_BUS_PUBLISH_PORT=4442
+      - SE_EVENT_BUS_SUBSCRIBE_PORT=4443
+      - SE_NODE_MAX_INSTANCES=1
+      - SE_NODE_MAX_SESSIONS=1
+      - SCREEN_WIDTH=1920
+      - SCREEN_HEIGHT=1080
+      - SCREEN_DEPTH=24
+      - SCREEN_DPI=96
+    volumes:
+      - ./selenium-grid-config.yaml:/opt/selenium/config.yaml:ro
+    ports:
+      - "7902:7900"
+    restart: unless-stopped
+    networks:
+      - selenium-grid
+
+networks:
+  selenium-grid:
+    driver: bridge

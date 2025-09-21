@@ -1,0 +1,945 @@
+2025-09-21 09:46:09 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 09:46:09 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.09.46.09.html
+2025-09-21 09:46:09 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='remote' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 09:46:09 [INFO] Tc001_AccountRegistrationTest - Remote execution on Windows with chrome via http://localhost:4444/wd/hub
+2025-09-21 09:46:09 [INFO] Tc001_AccountRegistrationTest - Attempt 1 to connect to remote grid
+2025-09-21 09:46:09 [WARN] Tc001_AccountRegistrationTest - Hub accessibility check failed: null
+2025-09-21 09:46:09 [ERROR] Tc001_AccountRegistrationTest - Failed to create RemoteWebDriver on attempt 1: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:09 [INFO] Tc001_AccountRegistrationTest - Waiting 5 seconds before retry...
+2025-09-21 09:46:14 [INFO] Tc001_AccountRegistrationTest - Attempt 2 to connect to remote grid
+2025-09-21 09:46:14 [WARN] Tc001_AccountRegistrationTest - Hub accessibility check failed: null
+2025-09-21 09:46:14 [ERROR] Tc001_AccountRegistrationTest - Failed to create RemoteWebDriver on attempt 2: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:14 [INFO] Tc001_AccountRegistrationTest - Waiting 5 seconds before retry...
+2025-09-21 09:46:19 [INFO] Tc001_AccountRegistrationTest - Attempt 3 to connect to remote grid
+2025-09-21 09:46:19 [WARN] Tc001_AccountRegistrationTest - Hub accessibility check failed: null
+2025-09-21 09:46:19 [ERROR] Tc001_AccountRegistrationTest - Failed to create RemoteWebDriver on attempt 3: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:19 [WARN] Tc001_AccountRegistrationTest - All 3 attempts failed. Falling back to local execution.
+2025-09-21 09:46:22 [INFO] Tc001_AccountRegistrationTest - Successfully fell back to local execution
+2025-09-21 09:46:26 [ERROR] Tc001_AccountRegistrationTest - Error during common driver setup: unknown error: net::ERR_CONNECTION_REFUSED   (Session info: chrome=140.0.7339.128) Build info: version: '4.35.0', revision: '1c58e5028b' System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8' Driver info: org.openqa.selenium.chrome.ChromeDriver Command: [1dd81ae45ff231098c9e4089a19e5551, get {url=http://192.168.1.3/opencart/upload/}] Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51300}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51300/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true} Session ID: 1dd81ae45ff231098c9e4089a19e5551
+org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_REFUSED
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1dd81ae45ff231098c9e4089a19e5551, get {url=http://192.168.1.3/opencart/upload/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51300}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51300/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1dd81ae45ff231098c9e4089a19e5551
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:325)
+	at testBase.BaseClass.setup(BaseClass.java:97)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:26 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='remote' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 09:46:26 [INFO] Tc002_verifyLoginTest - Remote execution on Windows with chrome via http://localhost:4444/wd/hub
+2025-09-21 09:46:26 [INFO] Tc002_verifyLoginTest - Attempt 1 to connect to remote grid
+2025-09-21 09:46:26 [WARN] Tc002_verifyLoginTest - Hub accessibility check failed: null
+2025-09-21 09:46:26 [ERROR] Tc002_verifyLoginTest - Failed to create RemoteWebDriver on attempt 1: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:26 [INFO] Tc002_verifyLoginTest - Waiting 5 seconds before retry...
+2025-09-21 09:46:31 [INFO] Tc002_verifyLoginTest - Attempt 2 to connect to remote grid
+2025-09-21 09:46:31 [WARN] Tc002_verifyLoginTest - Hub accessibility check failed: null
+2025-09-21 09:46:31 [ERROR] Tc002_verifyLoginTest - Failed to create RemoteWebDriver on attempt 2: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:31 [INFO] Tc002_verifyLoginTest - Waiting 5 seconds before retry...
+2025-09-21 09:46:36 [INFO] Tc002_verifyLoginTest - Attempt 3 to connect to remote grid
+2025-09-21 09:46:36 [WARN] Tc002_verifyLoginTest - Hub accessibility check failed: null
+2025-09-21 09:46:36 [ERROR] Tc002_verifyLoginTest - Failed to create RemoteWebDriver on attempt 3: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:46:36 [WARN] Tc002_verifyLoginTest - All 3 attempts failed. Falling back to local execution.
+2025-09-21 09:46:37 [INFO] Tc002_verifyLoginTest - Successfully fell back to local execution
+2025-09-21 09:46:42 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 09:46:42 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 09:46:44 [INFO] Tc002_verifyLoginTest - ****Finished Tc002_verifyLogin****
+2025-09-21 09:46:44 [INFO] Tc002_verifyLoginTest - Browser closed
+2025-09-21 09:47:18 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 09:47:18 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.09.47.18.html
+2025-09-21 09:47:18 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='remote' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 09:47:18 [INFO] Tc001_AccountRegistrationTest - Remote execution on Windows with chrome via http://localhost:4444/wd/hub
+2025-09-21 09:47:18 [INFO] Tc001_AccountRegistrationTest - Attempt 1 to connect to remote grid
+2025-09-21 09:47:18 [WARN] Tc001_AccountRegistrationTest - Hub accessibility check failed: null
+2025-09-21 09:47:18 [ERROR] Tc001_AccountRegistrationTest - Failed to create RemoteWebDriver on attempt 1: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:47:18 [INFO] Tc001_AccountRegistrationTest - Waiting 5 seconds before retry...
+2025-09-21 09:47:23 [INFO] Tc001_AccountRegistrationTest - Attempt 2 to connect to remote grid
+2025-09-21 09:47:23 [WARN] Tc001_AccountRegistrationTest - Hub accessibility check failed: null
+2025-09-21 09:47:23 [ERROR] Tc001_AccountRegistrationTest - Failed to create RemoteWebDriver on attempt 2: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:47:23 [INFO] Tc001_AccountRegistrationTest - Waiting 5 seconds before retry...
+2025-09-21 09:47:28 [INFO] Tc001_AccountRegistrationTest - Attempt 3 to connect to remote grid
+2025-09-21 09:47:28 [WARN] Tc001_AccountRegistrationTest - Hub accessibility check failed: null
+2025-09-21 09:47:28 [ERROR] Tc001_AccountRegistrationTest - Failed to create RemoteWebDriver on attempt 3: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:47:28 [WARN] Tc001_AccountRegistrationTest - All 3 attempts failed. Falling back to local execution.
+2025-09-21 09:47:30 [INFO] Tc001_AccountRegistrationTest - Successfully fell back to local execution
+2025-09-21 09:47:31 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 09:47:31 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 09:47:31 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 09:47:31 [DEBUG] Tc001_AccountRegistrationTest - Clicked My Account
+2025-09-21 09:47:31 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click Register
+2025-09-21 09:47:38 [DEBUG] Tc001_AccountRegistrationTest - Clicked Register
+2025-09-21 09:47:38 [INFO] Tc001_AccountRegistrationTest - Test data generated: firstName=WUGSR, lastName=OHICB, email=VsA167@gmail.com, phone=****8163
+2025-09-21 09:47:39 [DEBUG] Tc001_AccountRegistrationTest - Filled registration form (password masked)
+2025-09-21 09:47:41 [INFO] Tc001_AccountRegistrationTest - Submitted registration form
+2025-09-21 09:47:41 [INFO] Tc001_AccountRegistrationTest - Confirmation message received: Your Account Has Been Created!
+2025-09-21 09:47:42 [INFO] Tc001_AccountRegistrationTest - ===== Account Registration Test finished successfully =====
+2025-09-21 09:47:42 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 09:47:42 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 09:47:42 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='remote' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 09:47:42 [INFO] Tc002_verifyLoginTest - Remote execution on Windows with chrome via http://localhost:4444/wd/hub
+2025-09-21 09:47:42 [INFO] Tc002_verifyLoginTest - Attempt 1 to connect to remote grid
+2025-09-21 09:47:42 [WARN] Tc002_verifyLoginTest - Hub accessibility check failed: null
+2025-09-21 09:47:42 [ERROR] Tc002_verifyLoginTest - Failed to create RemoteWebDriver on attempt 1: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:47:42 [INFO] Tc002_verifyLoginTest - Waiting 5 seconds before retry...
+2025-09-21 09:47:47 [INFO] Tc002_verifyLoginTest - Attempt 2 to connect to remote grid
+2025-09-21 09:47:47 [WARN] Tc002_verifyLoginTest - Hub accessibility check failed: null
+2025-09-21 09:47:47 [ERROR] Tc002_verifyLoginTest - Failed to create RemoteWebDriver on attempt 2: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:47:47 [INFO] Tc002_verifyLoginTest - Waiting 5 seconds before retry...
+2025-09-21 09:47:52 [INFO] Tc002_verifyLoginTest - Attempt 3 to connect to remote grid
+2025-09-21 09:47:52 [WARN] Tc002_verifyLoginTest - Hub accessibility check failed: null
+2025-09-21 09:47:52 [ERROR] Tc002_verifyLoginTest - Failed to create RemoteWebDriver on attempt 3: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+java.lang.RuntimeException: Selenium Hub is not accessible at: http://localhost:4444/wd/hub
+	at testBase.BaseClass.createRemoteDriverWithRetry(BaseClass.java:122)
+	at testBase.BaseClass.setup(BaseClass.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 09:47:52 [WARN] Tc002_verifyLoginTest - All 3 attempts failed. Falling back to local execution.
+2025-09-21 09:47:53 [INFO] Tc002_verifyLoginTest - Successfully fell back to local execution
+2025-09-21 09:47:55 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 09:47:55 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 09:47:56 [INFO] Tc002_verifyLoginTest - ****Finished Tc002_verifyLogin****
+2025-09-21 09:47:56 [INFO] Tc002_verifyLoginTest - Browser closed
+2025-09-21 11:50:52 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 11:50:53 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.11.50.53.html
+2025-09-21 11:50:53 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:50:53 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 11:51:03 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 11:51:03 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 11:51:03 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 11:51:03 [DEBUG] Tc001_AccountRegistrationTest - Clicked My Account
+2025-09-21 11:51:03 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click Register
+2025-09-21 11:52:10 [ERROR] Tc001_AccountRegistrationTest - Unexpected exception during account registration test
+org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 60.000
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d05ee1955c60f26d013ff469b5738d96, clickElement {id=f.78EFAC1D7C445554A01ECE11EEFBAEA1.d.873EEBBF26C5B7F4C34E53DB849716EE.e.52}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52408}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52408/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d05ee1955c60f26d013ff469b5738d96)] -> css selector: .dropdown-menu-right li:first-child]
+Session ID: d05ee1955c60f26d013ff469b5738d96
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.click(Unknown Source)
+	at pageObjects.HomePage.clickRegister(HomePage.java:22)
+	at testCases.Tc001_AccountRegistrationTest.verifyAccountRegistration(Tc001_AccountRegistrationTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 11:52:10 [INFO] Tc001_AccountRegistrationTest - Used test data: firstName=null, lastName=null, email=null, phone=****N/A, password=****(len=0)
+2025-09-21 11:52:10 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 11:52:10 [WARN] ExtentReportManager - Unexpected error while capturing screenshot for test: verifyAccountRegistration
+org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : 
+error
+undefined}
+  (Session info: chrome=140.0.7339.128): 
+error
+undefined
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d05ee1955c60f26d013ff469b5738d96, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52408}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52408/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d05ee1955c60f26d013ff469b5738d96
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:136)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:346)
+	at testBase.BaseClass.captureScreen(BaseClass.java:387)
+	at utilities.ExtentReportManager.attachScreenshotIfAvailable(ExtentReportManager.java:266)
+	at utilities.ExtentReportManager.onTestFailure(ExtentReportManager.java:172)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 11:52:10 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 11:52:10 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:52:10 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 11:53:11 [ERROR] Tc002_verifyLoginTest - Error during common driver setup: timeout: Timed out receiving message from renderer: 59.656   (Session info: chrome=140.0.7339.128) Build info: version: '4.35.0', revision: '1c58e5028b' System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8' Driver info: org.openqa.selenium.chrome.ChromeDriver Command: [3f6da45ef990cdb503048d1403ec0cb2, get {url=http://192.168.1.3/opencart/upload/}] Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52582}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52582/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true} Session ID: 3f6da45ef990cdb503048d1403ec0cb2
+org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 59.656
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3f6da45ef990cdb503048d1403ec0cb2, get {url=http://192.168.1.3/opencart/upload/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52582}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52582/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3f6da45ef990cdb503048d1403ec0cb2
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:325)
+	at testBase.BaseClass.setup(BaseClass.java:97)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2025-09-21 11:54:01 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 11:54:02 [INFO] Utils - [TestNG] Running:   D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml 
+2025-09-21 11:54:02 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.11.54.02.html
+2025-09-21 11:54:02 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:54:02 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 11:55:03 [ERROR] Tc001_AccountRegistrationTest - Error during common driver setup: timeout: Timed out receiving message from renderer: 59.792   (Session info: chrome=140.0.7339.128) Build info: version: '4.35.0', revision: '1c58e5028b' System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8' Driver info: org.openqa.selenium.chrome.ChromeDriver Command: [4e918faa1e3b41d1120cd44bd8fda9c4, get {url=http://192.168.1.3/opencart/upload/}] Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52726}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52726/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true} Session ID: 4e918faa1e3b41d1120cd44bd8fda9c4
+org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 59.792
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [4e918faa1e3b41d1120cd44bd8fda9c4, get {url=http://192.168.1.3/opencart/upload/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52726}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52726/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4e918faa1e3b41d1120cd44bd8fda9c4
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:325)
+	at testBase.BaseClass.setup(BaseClass.java:97)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2025-09-21 11:55:03 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:55:03 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 11:55:33 [ERROR] Tc002_verifyLoginTest - Error during common driver setup: no such window: target window already closed from unknown error: web view not found   (Session info: chrome=140.0.7339.128) Build info: version: '4.35.0', revision: '1c58e5028b' System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8' Driver info: org.openqa.selenium.chrome.ChromeDriver Command: [8aa16c34ae39208c3c6294ef6bdfcc7a, maximizeCurrentWindow {}] Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52824}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52824/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true} Session ID: 8aa16c34ae39208c3c6294ef6bdfcc7a
+org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.128)
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8aa16c34ae39208c3c6294ef6bdfcc7a, maximizeCurrentWindow {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52824}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52824/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8aa16c34ae39208c3c6294ef6bdfcc7a
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:630)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:634)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteWebDriverOptions$RemoteWindow.maximize(RemoteWebDriver.java:1060)
+	at testBase.BaseClass.setup(BaseClass.java:104)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2025-09-21 11:58:21 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 11:58:21 [INFO] Utils - [TestNG] Running:   D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml 
+2025-09-21 11:58:21 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.11.58.21.html
+2025-09-21 11:58:21 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:58:21 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 11:58:28 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 11:58:28 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 11:58:28 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 11:58:28 [ERROR] Tc001_AccountRegistrationTest - Unexpected exception during account registration test
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='My Account']"}
+  (Session info: chrome=140.0.7339.128)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.35.0', revision: '1c58e5028b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ee71b94772d31a4ad8b9a31a248196cd, findElement {using=xpath, value=//span[text()='My Account']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\thamilu\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49768}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49768/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ee71b94772d31a4ad8b9a31a248196cd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy32.click(Unknown Source)
+	at pageObjects.HomePage.clickMyacount(HomePage.java:18)
+	at testCases.Tc001_AccountRegistrationTest.verifyAccountRegistration(Tc001_AccountRegistrationTest.java:29)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2025-09-21 11:58:28 [INFO] Tc001_AccountRegistrationTest - Used test data: firstName=null, lastName=null, email=null, phone=****N/A, password=****(len=0)
+2025-09-21 11:58:28 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 11:58:29 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 11:58:29 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:58:29 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 11:58:32 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 11:58:32 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 11:58:33 [INFO] Tc002_verifyLoginTest - Browser closed
+2025-09-21 11:59:55 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 11:59:56 [INFO] Utils - [TestNG] Running:   D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml 
+2025-09-21 11:59:56 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.11.59.56.html
+2025-09-21 11:59:56 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 11:59:56 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 12:00:02 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:00:02 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 12:00:02 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 12:00:02 [DEBUG] Tc001_AccountRegistrationTest - Clicked My Account
+2025-09-21 12:00:02 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click Register
+2025-09-21 12:00:10 [DEBUG] Tc001_AccountRegistrationTest - Clicked Register
+2025-09-21 12:00:10 [INFO] Tc001_AccountRegistrationTest - Test data generated: firstName=VFNLR, lastName=QQCMS, email=Izu699@gmail.com, phone=****3802
+2025-09-21 12:00:11 [DEBUG] Tc001_AccountRegistrationTest - Filled registration form (password masked)
+2025-09-21 12:00:14 [INFO] Tc001_AccountRegistrationTest - Submitted registration form
+2025-09-21 12:00:14 [INFO] Tc001_AccountRegistrationTest - Confirmation message received: Your Account Has Been Created!
+2025-09-21 12:00:14 [INFO] Tc001_AccountRegistrationTest - ===== Account Registration Test finished successfully =====
+2025-09-21 12:00:14 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 12:00:14 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 12:00:14 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:00:14 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 12:00:17 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:00:17 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 12:00:18 [INFO] Tc002_verifyLoginTest - ****Finished Tc002_verifyLogin****
+2025-09-21 12:00:18 [INFO] Tc002_verifyLoginTest - Browser closed
+2025-09-21 12:04:50 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 12:04:50 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.12.04.50.html
+2025-09-21 12:04:50 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:04:50 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 12:04:53 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:04:53 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 12:04:53 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 12:04:53 [DEBUG] Tc001_AccountRegistrationTest - Clicked My Account
+2025-09-21 12:04:53 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click Register
+2025-09-21 12:05:01 [DEBUG] Tc001_AccountRegistrationTest - Clicked Register
+2025-09-21 12:05:01 [INFO] Tc001_AccountRegistrationTest - Test data generated: firstName=DJIQU, lastName=TKASB, email=IlE803@gmail.com, phone=****3290
+2025-09-21 12:05:01 [DEBUG] Tc001_AccountRegistrationTest - Filled registration form (password masked)
+2025-09-21 12:05:04 [INFO] Tc001_AccountRegistrationTest - Submitted registration form
+2025-09-21 12:05:04 [INFO] Tc001_AccountRegistrationTest - Confirmation message received: Your Account Has Been Created!
+2025-09-21 12:05:04 [INFO] Tc001_AccountRegistrationTest - ===== Account Registration Test finished successfully =====
+2025-09-21 12:05:04 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 12:05:04 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 12:05:04 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:05:04 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 12:05:06 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:05:06 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 12:05:07 [INFO] Tc002_verifyLoginTest - ****Finished Tc002_verifyLogin****
+2025-09-21 12:05:07 [INFO] Tc002_verifyLoginTest - Browser closed
+2025-09-21 12:14:30 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 12:14:31 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.12.14.31.html
+2025-09-21 12:14:31 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:14:31 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 12:14:34 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:14:34 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 12:14:34 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 12:14:35 [DEBUG] Tc001_AccountRegistrationTest - Clicked My Account
+2025-09-21 12:14:35 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click Register
+2025-09-21 12:14:42 [DEBUG] Tc001_AccountRegistrationTest - Clicked Register
+2025-09-21 12:14:42 [INFO] Tc001_AccountRegistrationTest - Test data generated: firstName=JBYLM, lastName=DIUMJ, email=ixU816@gmail.com, phone=****4513
+2025-09-21 12:14:42 [DEBUG] Tc001_AccountRegistrationTest - Filled registration form (password masked)
+2025-09-21 12:14:45 [INFO] Tc001_AccountRegistrationTest - Submitted registration form
+2025-09-21 12:14:45 [INFO] Tc001_AccountRegistrationTest - Confirmation message received: Your Account Has Been Created!
+2025-09-21 12:14:45 [INFO] Tc001_AccountRegistrationTest - ===== Account Registration Test finished successfully =====
+2025-09-21 12:14:45 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 12:14:45 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 12:14:45 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:14:45 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 12:14:48 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:14:48 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 12:14:49 [INFO] Tc002_verifyLoginTest - ****Finished Tc002_verifyLogin****
+2025-09-21 12:14:49 [INFO] Tc002_verifyLoginTest - Browser closed
+2025-09-21 12:16:19 [DEBUG] TestNG - suiteXmlPath: "D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\master.xml"
+2025-09-21 12:16:19 [INFO] ExtentReportManager - Extent report will be generated at: D:\data_Path\Eclipse\WorkSpace\OpenCartV3.0.4.1\reports\Test-Report-2025.09.21.12.16.19.html
+2025-09-21 12:16:19 [INFO] Tc001_AccountRegistrationTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:16:19 [INFO] Tc001_AccountRegistrationTest - Local execution on Windows with chrome
+2025-09-21 12:16:22 [INFO] Tc001_AccountRegistrationTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:16:22 [INFO] Tc001_AccountRegistrationTest - ===== Starting Account Registration Test =====
+2025-09-21 12:16:22 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click My Account
+2025-09-21 12:16:22 [DEBUG] Tc001_AccountRegistrationTest - Clicked My Account
+2025-09-21 12:16:22 [DEBUG] Tc001_AccountRegistrationTest - Navigating: click Register
+2025-09-21 12:16:23 [DEBUG] Tc001_AccountRegistrationTest - Clicked Register
+2025-09-21 12:16:23 [INFO] Tc001_AccountRegistrationTest - Test data generated: firstName=OLESE, lastName=OKHKW, email=Lof373@gmail.com, phone=****7742
+2025-09-21 12:16:24 [DEBUG] Tc001_AccountRegistrationTest - Filled registration form (password masked)
+2025-09-21 12:16:26 [INFO] Tc001_AccountRegistrationTest - Submitted registration form
+2025-09-21 12:16:26 [INFO] Tc001_AccountRegistrationTest - Confirmation message received: Your Account Has Been Created!
+2025-09-21 12:16:26 [INFO] Tc001_AccountRegistrationTest - ===== Account Registration Test finished successfully =====
+2025-09-21 12:16:26 [INFO] Tc001_AccountRegistrationTest - ===== Finished Account Registration Test =====
+2025-09-21 12:16:26 [INFO] Tc001_AccountRegistrationTest - Browser closed
+2025-09-21 12:16:26 [INFO] Tc002_verifyLoginTest - BASECLASS loaded. execution_env='local' remote_url='http://localhost:4444/wd/hub' browserParam='chrome'
+2025-09-21 12:16:26 [INFO] Tc002_verifyLoginTest - Local execution on Windows with chrome
+2025-09-21 12:16:29 [INFO] Tc002_verifyLoginTest - Browser launched at http://192.168.1.3/opencart/upload/
+2025-09-21 12:16:29 [INFO] Tc002_verifyLoginTest - ****Starting Tc002_verifyLogin****
+2025-09-21 12:16:29 [INFO] Tc002_verifyLoginTest - ****Finished Tc002_verifyLogin****
+2025-09-21 12:16:30 [INFO] Tc002_verifyLoginTest - Browser closed
